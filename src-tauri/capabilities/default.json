@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "The main window with the Tauri core permissions only. Every further permission is added by the task that needs it, so the field application stays least-privilege.",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

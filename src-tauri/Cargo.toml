@@ -1,0 +1,36 @@
+[package]
+name = "zarish-app"
+description = "The Tauri v2 desktop and mobile shell for ZarishHealth"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+license = "Apache-2.0"
+repository = "https://github.com/zarishhealth/app"
+authors = ["ZarishHealth maintainers"]
+publish = false
+
+# `src-tauri` is its own workspace: the app is not built with the `core` workspace.
+[workspace]
+
+[lib]
+# Mobile builds link the app as a library, which is why `run()` lives in `lib.rs`.
+name = "zarish_app_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2.12.4", features = [] }
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_debug_implementations = "warn"
+missing_docs = "warn"
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+unwrap_used = "warn"
+expect_used = "warn"
+dbg_macro = "warn"
+todo = "warn"

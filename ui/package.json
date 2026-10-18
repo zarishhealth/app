@@ -1,0 +1,11 @@
+{
+  "name": "zarish-ui",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The ZarishHealth web UI: the application shell and the workflow modules. Built into `ui/dist`, which the Tauri shell loads.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "scripts": {},
+  "dependencies": {},
+  "devDependencies": {}
+}
