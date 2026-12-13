@@ -5,7 +5,14 @@
   "description": "The ZarishHealth web UI: the application shell and the workflow modules. Built into `ui/dist`, which the Tauri shell loads.",
   "type": "module",
   "license": "Apache-2.0",
-  "scripts": {},
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "typecheck": "tsc --noEmit"
+  },
   "dependencies": {},
-  "devDependencies": {}
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^7.1.12"
+  }
 }
